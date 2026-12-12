@@ -14,9 +14,24 @@ Run your MemberPress membership site from Claude. Ask about members, memberships
 2. Open the plugin's **Connectors** tab and connect **membership-mcp**.
 3. Sign in on membershipmcp.ai when it asks, and choose the site Claude may use. Each connection works on one site; to add another site, connect again and pick it.
 
-The plugin brings the connector, a skill that teaches Claude how to work on a membership site safely, and two starter skills: **Build a course** (an outline or notes to a full draft course) and **Content flywheel** (this week's posts, drafted from what your members and visitors already show interest in). A starter skill only runs when your connection has the tools it uses; if one is missing, Claude says so instead of working around it. To add just the connector instead: **Customize > Connectors > Add custom connector**, with the URL `https://mcp.membershipmcp.ai/`.
+The plugin brings the connector, a skill that teaches Claude how to work on a membership site safely (with a reference of every tool a connection can list), and two starter skills: **Build a course** (an outline or notes to a full draft course) and **Content flywheel** (this week's posts, drafted from what your members and visitors already show interest in). A starter skill only runs when your connection has the tools it uses; if one is missing, Claude says so instead of working around it. To add just the connector instead: **Customize > Connectors > Add custom connector**, with the URL `https://mcp.membershipmcp.ai/`.
 
 Then ask, for example: "How many active members do I have?" or "Which members' payments failed this week?"
+
+## What Claude can do on your site
+
+What a connection offers depends on the site's access level, your WordPress account, and which plugins and add-ons are active. Across them, Claude can:
+
+- **Members, memberships and groups:** look up, add and update members, export them, request an import; draft memberships, groups and pricing pages; get a checkout link.
+- **Subscriptions and payments:** read subscriptions and payments, start a subscription, and ask for a refund, a cancellation, or a missing payment to be recorded or undone.
+- **Access:** read, audit and draft access rules, and check whether a member can see a page.
+- **Reports:** revenue, churn, cohorts, lifetime value, renewals, failed payments, engagement and content performance, plus Search Console and page speed.
+- **Content:** draft posts, pages, menus, courses, lessons and quizzes, upload media, set search details, and publish when you ask.
+- **Site settings:** coupons, reminders, the failed payment email, payment gateways, webhooks, plugins (install, activate, update) and user roles.
+- **Other plugins:** read MemberMouse, WishList Member, Paid Memberships Pro and BuddyBoss members and plans, grant or revoke BuddyBoss memberships, read MonsterInsights reports, and, with the Migration add-on (ask us for it), plan a move from MemberMouse or WishList Member to MemberPress and ask for the MemberMouse one.
+- **Membership MCP's own:** saved skills, the site's history and your notes for the AI, feedback, and a reset of the day's tool-call allowance.
+
+Every change says what it needs before it happens. Some save once you say yes in the chat. Some show a preview first and change only on a second call. Some wait for you in WordPress, under **MemberPress > MCP > Waiting for you**: refunds, cancellations, deletions, imports, recorded payments, coupons, gateways, plugins, settings, publishing a course and the moves. Nothing happens until you confirm there.
 
 ## Install in Claude Code
 
