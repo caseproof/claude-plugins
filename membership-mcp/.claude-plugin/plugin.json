@@ -2,14 +2,18 @@
   "name": "membership-mcp",
   "displayName": "Membership MCP",
   "icon": "./.claude-plugin/icon.png",
-  "version": "0.2.0",
-  "description": "Run your MemberPress membership site from Claude. Connects to your site through membershipmcp.ai: you sign in once, and Claude can look up members, memberships, subscriptions and transactions, and make the changes you ask for, with the site's owner confirming the ones that matter.",
-  "author": { "name": "Membership MCP", "url": "https://membershipmcp.ai" },
+  "version": "0.3.0",
+  "description": "Run your MemberPress membership site from Claude. Connects to your site through Membership MCP: you sign in once, and Claude can look up members, memberships, subscriptions and transactions, and make the changes you ask for, with the site's owner confirming the ones that matter.",
+  "author": {
+    "name": "Membership MCP, LLC",
+    "url": "https://membershipmcp.ai"
+  },
   "homepage": "https://membershipmcp.ai",
   "license": "GPL-2.0-or-later",
-  "keywords": ["memberpress", "membership", "wordpress", "mcp"],
-  "documentationUrl": "https://membershipmcp.ai/docs/connect-your-site/",
-  "supportUrl": "https://membershipmcp.ai/support/",
-  "privacyPolicyUrl": "https://membershipmcp.ai/privacy/",
-  "termsOfServiceUrl": "https://membershipmcp.ai/terms/"
+  "keywords": [
+    "memberpress",
+    "membership",
+    "wordpress",
+    "mcp"
+  ]
 }
