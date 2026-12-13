@@ -9,7 +9,6 @@ description: "Plans this week's posts from what your members and visitors alread
 
 This skill uses these Membership MCP tools:
 
-- `list_sites`
 - `memberpress_list_posts`
 - `memberpress_get_post`
 - `memberpress_find_content`
