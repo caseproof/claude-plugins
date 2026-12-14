@@ -1,5 +1,9 @@
 # Membership MCP for Claude: changelog
 
+## 0.4.1
+
+* The tool reference lists MonsterInsights Pro's four report reads: ecommerce, forms, publisher and Search Console.
+
 ## 0.4.0
 
 * The skill now carries a reference of every tool a Membership MCP connection can list: each tool's name, what it does, and what a call needs before anything changes. It is rebuilt from the tool lists whenever a tool is added, renamed or removed.

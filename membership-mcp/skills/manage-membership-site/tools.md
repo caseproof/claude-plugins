@@ -176,7 +176,11 @@ or an access level below Full that sends the change to the owner.
 
 | Tool | What it does | What it needs |
 | --- | --- | --- |
+| `monsterinsights_get_ecommerce_report` | Get MonsterInsights ecommerce report | Reads |
+| `monsterinsights_get_forms_report` | Get MonsterInsights forms report | Reads |
 | `monsterinsights_get_overview` | Get MonsterInsights overview report | Reads |
+| `monsterinsights_get_publisher_report` | Get MonsterInsights publisher report | Reads |
+| `monsterinsights_get_search_console_report` | Get MonsterInsights Search Console report | Reads |
 | `monsterinsights_get_settings` | Get MonsterInsights settings | Reads |
 | `monsterinsights_get_site_summary` | Get MonsterInsights site summary | Reads |
 
