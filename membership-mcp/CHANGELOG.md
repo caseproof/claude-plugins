@@ -1,5 +1,18 @@
 # Membership MCP for Claude: changelog
 
+## 0.4.3
+
+* The tool reference lists the new Paid Memberships Pro requests: assign or cancel a membership, set an expiration, refund an order, and create or update a discount code. Each waits for the site's owner to confirm in WordPress.
+* The tool reference lists BuddyBoss's two forum tools: start a topic and reply to one. Each waits for the owner too.
+
+## 0.4.2
+
+* The tool reference lists Paid Memberships Pro's four new reads: access checks, membership stats, a single order and subscriptions.
+* Creating a gift or a subscription, changing a member, changing a rule and managing a sub-account now wait for the site's owner to confirm in WordPress.
+* Uploading media previews first, then makes the change on a second call.
+* The tool reference lists the new BuddyBoss tools (groups, profile fields, profile types and activity posts, each waiting for the owner) and the member events read.
+* When a UK site or UK members are involved, the skill points to MemberPress's docs on the UK subscription rules that apply from 1 January 2027.
+
 ## 0.4.1
 
 * The tool reference lists MonsterInsights Pro's four report reads: ecommerce, forms, publisher and Search Console.

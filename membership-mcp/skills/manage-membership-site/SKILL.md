@@ -39,6 +39,11 @@ The tools reference in this skill's folder lists every tool a connection can lis
 9. If a tool says the outcome is unknown or a write is in progress, don't retry. Tell them, and check the result with a read first.
 10. After a change, read it back and tell them it's done, or waiting for the owner, in one sentence.
 11. A payment the gateway took that MemberPress doesn't show: check first. List the subscription's payments and compare them with what they see in Stripe or their gateway. Only when it's really missing, ask to record it, with the gateway's charge ID (on Stripe `ch_` or `py_`, not the `in_` invoice ID). The owner confirms it in WordPress; it charges no one and sends no email. A recorded payment can be undone the same way, but events already sent to their integrations and webhooks are not reversed.
+12. A UK site or UK members: MemberPress's UK subscription contract rules apply from 1 January 2027. When you create a membership, set up checkout, add a reminder, or cancel or refund, mention them and link MemberPress's doc for that task; the links come with this connection's instructions. State no rule of your own; what the rules require is in MemberPress's four docs:
+    - the rules and setup checklist;
+    - memberships and checkout, including keeping subscriptions made before 2027 out of the new reminders and cooling-off notice;
+    - reminders, cancellations and refunds, including the cooling-off period;
+    - the key information block.
 
 ## Moving from MemberMouse or WishList Member
 

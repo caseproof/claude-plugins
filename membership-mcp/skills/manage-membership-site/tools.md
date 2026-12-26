@@ -29,6 +29,7 @@ or an access level below Full that sends the change to the owner.
 
 | Tool | What it does | What it needs |
 | --- | --- | --- |
+| `core_get_site_info` | Get site information | Reads |
 | `memberpress_activate_plugin` | Activate plugin | Waits for the owner in WordPress |
 | `memberpress_audit_rules` | Audit access rules | Reads |
 | `memberpress_change_user_role` | Change user role | Waits for the owner in WordPress |
@@ -39,7 +40,7 @@ or an access level below Full that sends the change to the owner.
 | `memberpress_content_performance` | Analyze content performance | Reads |
 | `memberpress_create_coupon` | Create coupon | Waits for the owner in WordPress |
 | `memberpress_create_course` | Create course | Saves in one call: ask first |
-| `memberpress_create_gift` | Create gift | Saves in one call: ask first |
+| `memberpress_create_gift` | Create gift | Waits for the owner in WordPress |
 | `memberpress_create_group` | Create group | Saves in one call: ask first; also: previews, then changes on a second call |
 | `memberpress_create_lesson` | Create course lesson | Saves in one call: ask first |
 | `memberpress_create_member` | Create member | Saves in one call: ask first |
@@ -51,7 +52,7 @@ or an access level below Full that sends the change to the owner.
 | `memberpress_create_reminder` | Create email reminder | Waits for the owner in WordPress |
 | `memberpress_create_rule` | Create access rule | Saves in one call: ask first |
 | `memberpress_create_section` | Create course section | Saves in one call: ask first |
-| `memberpress_create_subscription` | Create subscription | Saves in one call: ask first |
+| `memberpress_create_subscription` | Create subscription | Waits for the owner in WordPress |
 | `memberpress_create_webhook` | Create webhook | Waits for the owner in WordPress |
 | `memberpress_deactivate_plugin` | Turn off plugin | Waits for the owner in WordPress |
 | `memberpress_delete_member` | Delete member | Waits for the owner in WordPress |
@@ -77,7 +78,7 @@ or an access level below Full that sends the change to the owner.
 | `memberpress_get_menu` | Get menu | Reads |
 | `memberpress_get_page_seo` | Get page SEO | Reads |
 | `memberpress_get_post` | Get post | Reads |
-| `memberpress_get_protected_content` | Get protected content | Reads |
+| `memberpress_get_protected_content` | Member access to protected content | Reads |
 | `memberpress_get_quiz_attempts` | Get quiz attempts | Reads |
 | `memberpress_get_request_status` | Get the status of a request | Reads |
 | `memberpress_get_revenue_report` | Get revenue report | Reads |
@@ -99,6 +100,7 @@ or an access level below Full that sends the change to the owner.
 | `memberpress_list_groups` | List groups | Reads |
 | `memberpress_list_lessons` | List lessons | Reads |
 | `memberpress_list_media` | List media | Reads |
+| `memberpress_list_member_events` | List member events | Reads |
 | `memberpress_list_members` | List members | Reads |
 | `memberpress_list_memberships` | List memberships | Reads |
 | `memberpress_list_menus` | List menus | Reads |
@@ -114,7 +116,7 @@ or an access level below Full that sends the change to the owner.
 | `memberpress_list_users` | List users | Reads |
 | `memberpress_list_webhooks` | List webhooks | Reads |
 | `memberpress_ltv_analysis` | Analyze lifetime value | Reads |
-| `memberpress_manage_sub_account` | Manage sub-account | Waits for the owner in WordPress; also: saves in one call: ask first |
+| `memberpress_manage_sub_account` | Manage sub-account | Waits for the owner in WordPress |
 | `memberpress_manage_subscription` | Manage subscription | Waits for the owner in WordPress |
 | `memberpress_member_engagement` | Analyze member engagement | Reads |
 | `memberpress_publish_course` | Publish course | Waits for the owner in WordPress |
@@ -142,26 +144,34 @@ or an access level below Full that sends the change to the owner.
 | `memberpress_update_failed_payment_email` | Update failed-payment email | Waits for the owner in WordPress |
 | `memberpress_update_gateway` | Update payment gateway display | Waits for the owner in WordPress |
 | `memberpress_update_group` | Update group | Previews, then changes on a second call |
-| `memberpress_update_member` | Update member | Saves in one call: ask first |
+| `memberpress_update_member` | Update member | Saves in one call: ask first; also: waits for the owner in wordpress |
 | `memberpress_update_membership` | Update membership | Previews, then changes on a second call; also: waits for the owner in wordpress |
 | `memberpress_update_plugin` | Update plugin | Waits for the owner in WordPress |
 | `memberpress_update_post` | Update post or page | Previews, then changes on a second call; also: waits for the owner in wordpress |
 | `memberpress_update_reminder` | Update email reminder | Waits for the owner in WordPress |
-| `memberpress_update_rule` | Update rule | Previews, then changes on a second call |
+| `memberpress_update_rule` | Update rule | Previews, then changes on a second call; also: waits for the owner in wordpress |
 | `memberpress_update_settings` | Update settings | Waits for the owner in WordPress |
-| `memberpress_upload_media` | Upload media | Saves in one call: ask first |
+| `memberpress_upload_media` | Upload media | Previews, then changes on a second call |
 | `memberpress_withdraw_request` | Withdraw a request | Saves in one call: ask first |
 
 ## With BuddyBoss active
 
 | Tool | What it does | What it needs |
 | --- | --- | --- |
+| `buddyboss_create_group` | Create a group | Waits for the owner in WordPress |
+| `buddyboss_create_topic` | Start a forum topic | Waits for the owner in WordPress |
 | `buddyboss_get_member` | Get member | Reads |
 | `buddyboss_grant_membership` | Grant membership | Waits for the owner in WordPress |
 | `buddyboss_list_members` | List members | Reads |
 | `buddyboss_list_memberships` | List memberships | Reads |
 | `buddyboss_manage_group_member` | Add or remove a group member | Waits for the owner in WordPress |
+| `buddyboss_post_activity` | Post an update to the site feed or a group | Waits for the owner in WordPress |
+| `buddyboss_reply_to_topic` | Reply to a forum topic | Waits for the owner in WordPress |
 | `buddyboss_revoke_membership` | Revoke membership | Waits for the owner in WordPress |
+| `buddyboss_save_profile_field` | Create or edit a profile field | Waits for the owner in WordPress |
+| `buddyboss_set_member_fields` | Set a member's profile fields | Waits for the owner in WordPress |
+| `buddyboss_set_member_type` | Set or remove a member's profile type | Waits for the owner in WordPress |
+| `buddyboss_update_group` | Update a group | Waits for the owner in WordPress |
 
 ## With MemberMouse active
 
@@ -188,11 +198,21 @@ or an access level below Full that sends the change to the owner.
 
 | Tool | What it does | What it needs |
 | --- | --- | --- |
+| `pmpro_assign_membership` | Assign Paid Memberships Pro membership | Waits for the owner in WordPress |
+| `pmpro_cancel_membership` | Cancel Paid Memberships Pro membership | Waits for the owner in WordPress |
+| `pmpro_check_access` | Check Paid Memberships Pro access | Reads |
+| `pmpro_create_discount_code` | Create Paid Memberships Pro discount code | Waits for the owner in WordPress |
 | `pmpro_get_member` | Get Paid Memberships Pro member | Reads |
+| `pmpro_get_membership_stats` | Get Paid Memberships Pro membership stats | Reads |
+| `pmpro_get_order` | Get Paid Memberships Pro order | Reads |
 | `pmpro_list_discount_codes` | List Paid Memberships Pro discount codes | Reads |
 | `pmpro_list_levels` | List Paid Memberships Pro levels | Reads |
 | `pmpro_list_members` | List Paid Memberships Pro members | Reads |
 | `pmpro_list_orders` | List Paid Memberships Pro orders | Reads |
+| `pmpro_list_subscriptions` | List Paid Memberships Pro subscriptions | Reads |
+| `pmpro_refund_order` | Refund Paid Memberships Pro order | Waits for the owner in WordPress |
+| `pmpro_set_membership_expiration` | Set Paid Memberships Pro expiration | Waits for the owner in WordPress |
+| `pmpro_update_discount_code` | Update Paid Memberships Pro discount code | Waits for the owner in WordPress |
 
 ## With WishList Member active
 
